@@ -1,0 +1,13 @@
+{
+  "name": "terminal-bridge-demo",
+  "version": "1.0.0",
+  "description": "Idempotent card-terminal payments: one receipt, at most one charge",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node demo.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
